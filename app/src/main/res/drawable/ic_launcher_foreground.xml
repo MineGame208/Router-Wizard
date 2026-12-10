@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Wi-Fi: outer arc -->
+    <path
+        android:strokeColor="#BEFFFFFF"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M38.44,43.94 A22,22 0 0,1 69.56,43.94" />
+
+    <!-- Wi-Fi: middle arc -->
+    <path
+        android:strokeColor="#E8FFFFFF"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M43.39,48.89 A15,15 0 0,1 64.61,48.89" />
+
+    <!-- Wi-Fi: inner arc -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M48.34,53.84 A8,8 0 0,1 59.66,53.84" />
+
+    <!-- Wi-Fi: dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,56.2 a3.3,3.3 0 1,0 0.01,0 z" />
+
+    <!-- antennas -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.1"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M38,69.5 L34.5,57.5" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.1"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M70,69.5 L73.5,57.5" />
+
+    <!-- soft glow under the router -->
+    <path android:pathData="M28,75 a26,12 0 1,0 52,0 a26,12 0 1,0 -52,0 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="75"
+                android:gradientRadius="26">
+                <item android:offset="0" android:color="#33FFFFFF" />
+                <item android:offset="1" android:color="#00FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- router body -->
+    <path android:pathData="M40.2,69 L67.8,69 A4.2,4.2 0 0,1 72,73.2 L72,76.3 A4.2,4.2 0 0,1 67.8,80.5 L40.2,80.5 A4.2,4.2 0 0,1 36,76.3 L36,73.2 A4.2,4.2 0 0,1 40.2,69 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="69"
+                android:endX="54"
+                android:endY="80.5">
+                <item android:offset="0" android:color="#FFFFFFFF" />
+                <item android:offset="1" android:color="#FFBCE7F6" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- accent line on the front panel -->
+    <path
+        android:strokeColor="#FF00C2D8"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M39,73.8 L69,73.8" />
+
+    <!-- power LED -->
+    <path
+        android:fillColor="#FF00E5FF"
+        android:pathData="M40.5,76.45 a1.35,1.35 0 1,0 0.01,0 z" />
+
+    <!-- status LEDs -->
+    <path
+        android:fillColor="#FF0D47A1"
+        android:pathData="M61.5,76.8 a1,1 0 1,0 0.01,0 z" />
+    <path
+        android:fillColor="#FF0D47A1"
+        android:pathData="M65.7,76.8 a1,1 0 1,0 0.01,0 z" />
+    <path
+        android:fillColor="#FF0D47A1"
+        android:pathData="M69.9,76.8 a1,1 0 1,0 0.01,0 z" />
+</vector>

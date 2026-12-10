@@ -1,4 +1,8 @@
-# Мастер роутера (Router Wizard)
+<p align="center">
+  <img src="docs/icon.png" width="120" alt="Router Wizard icon">
+</p>
+
+<h1 align="center">Мастер роутера (Router Wizard)</h1>
 
 Android-приложение на Kotlin + Jetpack Compose для настройки Wi-Fi-роутеров
 практически любого бренда и проверки домашней сети. Приложение находит роутер

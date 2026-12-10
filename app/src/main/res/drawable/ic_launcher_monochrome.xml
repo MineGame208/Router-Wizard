@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Monochrome layer for Android 13+ themed icons: single-colour silhouette -->
+
+    <!-- Wi-Fi arcs -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M38.44,43.94 A22,22 0 0,1 69.56,43.94" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M43.39,48.89 A15,15 0 0,1 64.61,48.89" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M48.34,53.84 A8,8 0 0,1 59.66,53.84" />
+
+    <!-- Wi-Fi dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,56.2 a3.3,3.3 0 1,0 0.01,0 z" />
+
+    <!-- antennas -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.1"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M38,69.5 L34.5,57.5" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.1"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M70,69.5 L73.5,57.5" />
+
+    <!-- router body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40.2,69 L67.8,69 A4.2,4.2 0 0,1 72,73.2 L72,76.3 A4.2,4.2 0 0,1 67.8,80.5 L40.2,80.5 A4.2,4.2 0 0,1 36,76.3 L36,73.2 A4.2,4.2 0 0,1 40.2,69 Z" />
+</vector>
