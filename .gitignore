@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+app/build/
+.kotlin/
+
+# Local config
+local.properties
+key.properties
+keystore/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# APK
+dist/
